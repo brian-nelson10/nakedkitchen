@@ -19,6 +19,7 @@ const Takeout = () => {
           <PopUpHero />
         </section>
         <section className="relative h-fit overflow-hidden grass">
+          <div>PORK 24 HR AHEAD / CHICKEN 4-6 HOURS LEADTIME PREFFERED!</div>
           <div className="m-2 md:mx-[18rem] mb-[5rem]">
             <PdfViewer />
           </div>

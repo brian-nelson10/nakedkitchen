@@ -136,7 +136,7 @@ const Home = () => {
                  <p className="font-benditos text-[2rem] md:text-[4rem] leading-tight">
                 FRIDAY - SATURDAY 9AM - 10PM </p>
                  <p className="font-benditos text-[2rem] md:text-[4rem] leading-tight">
-                SUNDAY 9AM - 7PM</p>
+                SUNDAY 9AM - 4PM</p>
                 </div>
               <p className="font-benditos text-[1rem] md:text-[2rem] leading-tight">
                 Born from the two beliefs that food is medicine and community is medicine.</p>

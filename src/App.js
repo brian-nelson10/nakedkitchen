@@ -220,7 +220,7 @@ function App() {
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/home" element={<Home />} />
-                <Route path="/about" element={<About />} />
+                {/* <Route path="/about" element={<About />} /> */}
                 <Route path="/menus" element={<Menu />} />
                 <Route path="/breakfast" element={<MenuBreakfast />} />
                 <Route path="/lunch" element={<MenuLunchDinner />} />
