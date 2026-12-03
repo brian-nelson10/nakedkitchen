@@ -5,7 +5,6 @@ import { useNavigate } from "react-router-dom";
 import NewButton from "../../components/Button/newbutton";
 const BreakfastHero = () => {
     const navigate = useNavigate();
-    
     return (
         <><div className="text-[#FD3E31] mt-[2rem] md:mt-0 font-benditos text-[5.5rem] md:text-[10rem] uppercase">
             <motion.p
@@ -27,9 +26,9 @@ const BreakfastHero = () => {
                     animate={{ opacity: 1 }}
                     transition={{ duration: .5, delay: .6 }}>
                     
-                    <NewButton onClick={() => navigate("/order")}>
-                        Order Now
-                    </NewButton>
+                    <NewButton onClick={() => window.open("https://order.toasttab.com/online/naked-kitchen-2336-north-liberty-street", "_blank")}>
+    Order Now
+</NewButton>
                 </motion.p>
             </div></>
     )

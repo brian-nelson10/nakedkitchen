@@ -24,7 +24,7 @@ const LunchDinnerHero = () => {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ duration: .5, delay: .6 }}>
-                    <NewButton onClick={() => navigate("/order")}>
+                    <NewButton onClick={() => window.open("https://order.toasttab.com/online/naked-kitchen-2336-north-liberty-street", "_blank")}>
                         Order Now
                     </NewButton>
                 </motion.p>

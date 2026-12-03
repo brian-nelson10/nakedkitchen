@@ -22,7 +22,7 @@ const PopUpHero = () => {
                     MENU</motion.p>
             </div>
             <div className="m-8">
-                <NewButton onClick={() => navigate("/order")}>
+                <NewButton onClick={() => window.open("https://order.toasttab.com/online/naked-kitchen-2336-north-liberty-street", "_blank")}>
                     Order Now
                 </NewButton>
             </div>
